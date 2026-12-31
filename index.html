@@ -1,16 +1,113 @@
-<!doctype html>
-<html>
-    <head>
-        <title>Localconnect</title>
-        <link rel="stylesheet" href="style.css">
-        </head>
-        <body>
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
 
+    <nav>
+        <h2>LocalConnect</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
         <h1>Welcome to LocalConnect</h1>
+        <p>Find trusted local service providers easily.</p>
+    </header>
 
-        <p>Find Local Service Providers easily </p>
+    <section class="search-section">
+        <h2>Find the Right Service Near You</h2>
+        <p>What service do you need?</p>
+        <input type="text" id="searchInput"
+            placeholder="Electrician, Plumber, Tutor...">
+        <button id="searchButton">Search</button>
+        <button id="resetButton">Show All</button>
+        <p id="searchMessage"></p>
+    </section>
 
-        </body>
+    <section class="services" id="services">
+        <h2>Our Popular Services</h2>
 
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Electrician</h3>
+                <p>Find skilled electricians near you.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Plumber</h3>
+                <p>Get help with plumbing problems.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Tutor</h3>
+                <p>Find tutors for your studies.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Cleaner</h3>
+                <p>Find reliable cleaning services.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Why Choose LocalConnect?</h2>
+        <p>We help you find trusted local professionals easily.</p>
+
+        <div class="about-container">
+            <div>
+                <h3>Trusted Providers</h3>
+                <p>Find reliable professionals.</p>
+            </div>
+
+            <div>
+                <h3>Easy Booking</h3>
+                <p>Request services easily.</p>
+            </div>
+
+            <div>
+                <h3>Local Services</h3>
+                <p>Find professionals nearby.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions? Get in touch.</p>
+
+        <form id="contactForm">
+            <input type="text" id="customerName"
+                placeholder="Your Name" required>
+
+            <input type="email" id="customerEmail"
+                placeholder="Your Email" required>
+
+            <textarea id="customerMessage"
+                placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="contactMessage"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 LocalConnect. All rights reserved.</p>
+    </footer>
+
+</body>
 </html>
